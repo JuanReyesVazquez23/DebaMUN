@@ -18,5 +18,3 @@ temp/
 *.tsbuildinfo
 .DS_Store
 config.bat
-.env
-.env.*
